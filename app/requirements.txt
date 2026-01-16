@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+torch
+torchvision
+opencv-python-headless
+pillow
+python-multipart
+minio
+mlflow
+evaluate
+boto3
+imageio
+imageio[ffmpeg]
+python-dotenv
